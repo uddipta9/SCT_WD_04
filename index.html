@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App Pro</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <h1>📝 My Tasks</h1>
+      <button id="themeToggle">🌙</button>
+    </div>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+      <input type="datetime-local" id="taskDateTime" />
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <p class="task-counter">
+      Total: <span id="totalCount">0</span> |
+      Completed: <span id="completedCount">0</span>
+    </p>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
